@@ -447,6 +447,6 @@ If you run a public instance, please read the
 [compliant-deployment checklist](#compliant-deployments-gdpr--nlpd) first.
 
 <p align="center">
-  Built by <a href="https://stackops.ch">StackOps</a>, part of the Ghost suite.<br>
+  Built by <a href="https://stackops.fr">StackOps</a>, part of the Ghost suite.<br>
   <sub>If Ghostbit is useful to you, a star helps other people find it.</sub>
 </p>

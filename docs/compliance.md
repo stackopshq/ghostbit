@@ -29,7 +29,7 @@ For the record, ghostbit.dev runs with:
 
 ```env
 PRIVACY_OPERATOR="StackOps (France)"
-PRIVACY_CONTACT_URL=mailto:privacy@stackops.ch
+PRIVACY_CONTACT_URL=mailto:privacy@stackops.fr
 PRIVACY_AUTHORITY="the CNIL (France)"
 ```
 
