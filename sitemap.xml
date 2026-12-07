@@ -2,50 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://docs.ghostbit.dev/</loc>
-         <lastmod>2026-08-31</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://docs.ghostbit.dev/api/</loc>
-         <lastmod>2026-08-31</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://docs.ghostbit.dev/cli-powershell/</loc>
-         <lastmod>2026-08-31</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://docs.ghostbit.dev/cli/</loc>
-         <lastmod>2026-08-31</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://docs.ghostbit.dev/compliance/</loc>
-         <lastmod>2026-08-31</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://docs.ghostbit.dev/configuration/</loc>
-         <lastmod>2026-08-31</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://docs.ghostbit.dev/encryption/</loc>
-         <lastmod>2026-08-31</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://docs.ghostbit.dev/getting-started/</loc>
-         <lastmod>2026-08-31</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://docs.ghostbit.dev/self-hosting/</loc>
-         <lastmod>2026-08-31</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://docs.ghostbit.dev/adr/0001-zero-knowledge-crypto/</loc>
-         <lastmod>2026-08-31</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://docs.ghostbit.dev/adr/0002-argon2id-kdf/</loc>
-         <lastmod>2026-08-31</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
     <url>
          <loc>https://docs.ghostbit.dev/adr/0003-elastic-license-v2/</loc>
-         <lastmod>2026-08-31</lastmod>
+         <lastmod>2026-12-07</lastmod>
     </url>
 </urlset>
