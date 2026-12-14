@@ -20,7 +20,7 @@ dependencies:
   ed25519_edwards: 0.3.2
   hex: 0.2.0
   yaml: 3.1.2
-  source_span: 1.10.0
+  source_span: 1.10.2
   github: 9.17.0
   args: 2.4.2
   crypto: 3.0.8
